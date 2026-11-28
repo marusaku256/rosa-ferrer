@@ -35,6 +35,7 @@ a{color:inherit}
 .who{display:flex;flex-direction:column;line-height:1.2}
 .who b{font:600 18px Outfit,sans-serif}
 .who span{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+@media (min-width:761px){.who em{white-space:nowrap}}
 .shield{width:15px;height:15px;flex:none;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 /* passeio */
@@ -79,6 +80,12 @@ a{color:inherit}
 .trust .lead{color:var(--muted);font-size:17px;margin:16px 0 24px;max-width:46ch}
 .badge{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:22px;background:rgba(201,224,79,.08);border:1px solid rgba(201,224,79,.35)}
 .badge svg{width:46px;height:46px;flex:none;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.face{position:relative;flex:none;width:76px;height:76px}
+.face img{width:76px;height:76px;border-radius:999px;object-fit:cover;border:2px solid var(--accent)}
+.badge .face svg{position:absolute;right:-4px;bottom:-4px;width:28px;height:28px;padding:5px;border-radius:999px;background:#12100e;border:1px solid rgba(201,224,79,.5)}
+.host{display:flex;align-items:center;gap:12px;margin:0 0 18px;font-size:15px;color:var(--muted)}
+.host img{width:52px;height:52px;border-radius:999px;object-fit:cover;border:2px solid var(--accent);flex:none}
+.host b{display:block;color:var(--ink);font:600 16px Outfit,sans-serif}
 .badge b{display:block;font:600 20px/1.2 Outfit,sans-serif}
 .badge span{display:block;font-size:14px;color:var(--muted)}
 .verify{margin-top:16px}
@@ -193,8 +200,8 @@ footer{padding:28px max(5vw,16px) 36px;display:flex;flex-wrap:wrap;justify-conte
         <h2 id="seg-t">Comprar imóvel exige confiança. Confira antes de tudo.</h2>
         <p class="lead">Sou Rosa Ferrer, corretora de imóveis registrada no Conselho Regional de Corretores de Imóveis de São Paulo. Meu registro é público: você pode conferir em segundos no site oficial do conselho.</p>
         <div class="badge">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
-          <div><b>CRECI-SP 124461-F</b><span>Rosa Ferrer · Corretora de imóveis</span></div>
+          <span class="face"><img src="rosa.jpg" alt="Rosa Ferrer, corretora de imóveis" width="76" height="76"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <div><b>Rosa Ferrer</b><span>Corretora de imóveis · CRECI-SP 124461-F</span></div>
         </div>
         <div class="verify">
           <a class="btn btn-ghost" href="https://www.crecisp.gov.br" target="_blank" rel="noopener">Conferir meu registro no CRECI-SP</a>
@@ -225,6 +232,7 @@ footer{padding:28px max(5vw,16px) 36px;display:flex;flex-wrap:wrap;justify-conte
     <div class="bg" aria-hidden="true"></div>
     <div class="card glass">
       <div>
+        <div class="host"><img src="rosa.jpg" alt="" width="52" height="52"><div><b>Rosa Ferrer</b>Corretora de imóveis · CRECI-SP 124461-F</div></div>
         <h2 id="visita-t">Gostou do que viu? Vamos marcar a sua visita.</h2>
         <p class="lead">Eu te acompanho na visita, tiro suas dúvidas sobre o financiamento e te ajudo a escolher a unidade certa para o seu orçamento.</p>
         <ul class="facts">
